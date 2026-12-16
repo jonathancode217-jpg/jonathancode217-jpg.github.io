@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.jonathancode217_jpg.twa",
+        "sha256_cert_fingerprints": ["0E:13:56:1C:6B:0D:EC:95:74:FE:E5:17:B3:42:70:F2:7D:74:70:47:1C:99:EC:6C:E0:51:17:B7:36:F2:A7:56"]
+      }
+    }]
